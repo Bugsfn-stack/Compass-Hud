@@ -1,9 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "facinghud",
-  "version": "1.0.0",
-  "name": "Facing HUD",
-  "environment": "client",
-  "entrypoints": { "client": ["facinghud.FacingHud"] },
-  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*" }
-}
